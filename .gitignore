@@ -1,0 +1,12 @@
+# Signing keys stay local
+keys/
+*.pk8
+*.jks
+*.keystore
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
