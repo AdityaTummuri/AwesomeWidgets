@@ -238,6 +238,11 @@ public final class Engine {
                 float w = num(n, "shape_width", 20);
                 boolean square = kind.equals("CIRCLE") || kind.equals("EXAGON") || kind.equals("SQUIRCLE") || kind.equals("ARC") || kind.equals("SLICE");
                 float h = square ? w : num(n, "shape_height", w);
+                if (kind.equals("ARC")) {
+                    // an arc's box is only as tall as the arc itself (it is centred on the top of its circle)
+                    double half = Math.toRadians(Math.min(360, Math.abs(num(n, "shape_angle", 90))) / 2);
+                    h = (float) (w / 2 * (1 - Math.cos(half)));
+                }
                 return new float[]{Math.max(0, w), Math.max(0, h)};
             }
             case "TextModule": case "CurvedTextModule": {
@@ -370,7 +375,10 @@ public final class Engine {
                 g.beginLayer(Gfx.OVER, 1);
                 drawItem(b, ax, ay, sc, true);
                 g.beginLayer(Gfx.SRC_IN, 1);
-                int end = all ? items.size() : i + 2;
+                // CLIP_NEXT clips the next item that is actually drawn (hidden ones are skipped)
+                int end = i + 2;
+                if (all) end = items.size();
+                else while (end < items.size() && hidden(items.get(end - 1).n)) end++;
                 for (int j = i + 1; j < end; j++) drawItem(items.get(j), ax, ay, sc, false);
                 g.endLayer();
                 g.endLayer();
@@ -479,8 +487,9 @@ public final class Engine {
                 return p.close();
             }
             case "ARC": {
+                // the arc is centred on the top of the circle
                 float sweep = num(n, "shape_angle", 90);
-                return p.arc(0, 0, w, h, -90, sweep);
+                return p.arc(0, 0, w, w, -90 - sweep / 2, sweep);
             }
             case "PATH": return Svg.path(str(n, "shape_path", ""), w, h);
             case "SQUIRCLE": return p.roundRect(0, 0, w, h, Math.min(w, h) * 0.3f);
@@ -497,7 +506,8 @@ public final class Engine {
         Gfx.Paint p = new Gfx.Paint();
         p.color = color(n, "paint_color", 0xFFFFFFFF);
         boolean stroke = str(n, "paint_style", "FILL").toUpperCase(Locale.ROOT).equals("STROKE") || kind.equals("ARC");
-        if (stroke) p.stroke = Math.max(0.1f, num(n, "paint_stroke", 2));
+        if (stroke) p.stroke = Math.max(0.1f, kind.equals("ARC") ? num(n, "shape_height", num(n, "paint_stroke", 2))
+                : num(n, "paint_stroke", 2));
         if (asMask) {
             p.color = 0xFFFFFFFF;
             g.draw(shapePath(kind, w, h, n), p);

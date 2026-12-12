@@ -86,7 +86,20 @@ final class AwData implements Expr.Data {
             case "man": return Build.MANUFACTURER;
             case "aver": try { return Double.valueOf(Build.VERSION.RELEASE.split("\\.")[0]); } catch (Exception e) { return (double) Build.VERSION.SDK_INT; }
             case "boot": return new Expr.When(System.currentTimeMillis() - SystemClock.elapsedRealtime());
-            case "pkgname": { MediaController c = controller(); return c == null ? "" : c.getPackageName(); }
+            case "pkgname": {
+                // si(pkgname, <package>) is that app's name; plain si(pkgname) the playing app's package
+                if (args.size() > 1) {
+                    String pkg = Expr.str(args.get(1)).trim();
+                    try {
+                        android.content.pm.PackageManager pm = ctx.getPackageManager();
+                        return String.valueOf(pm.getApplicationLabel(pm.getApplicationInfo(pkg, 0)));
+                    } catch (Exception e) {
+                        return pkg;
+                    }
+                }
+                MediaController c = controller();
+                return c == null ? "" : c.getPackageName();
+            }
             case "volmusic": {
                 AudioManager a = (AudioManager) ctx.getSystemService(Context.AUDIO_SERVICE);
                 int max = a.getStreamMaxVolume(AudioManager.STREAM_MUSIC);

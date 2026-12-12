@@ -90,6 +90,7 @@ final class AndroidGfx implements Gfx {
         if (p.stroke > 0) {
             a.setStyle(android.graphics.Paint.Style.STROKE);
             a.setStrokeWidth(p.stroke);
+            a.setStrokeJoin(android.graphics.Paint.Join.ROUND);
         }
         switch (p.mode) {
             case CLEAR: a.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.CLEAR)); break;

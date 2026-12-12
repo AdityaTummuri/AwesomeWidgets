@@ -133,7 +133,7 @@ final class DesktopGfx implements Gfx {
             g.setColor(col(paint.color));
         }
         if (paint.stroke > 0) {
-            g.setStroke(new BasicStroke(paint.stroke, BasicStroke.CAP_BUTT, BasicStroke.JOIN_MITER));
+            g.setStroke(new BasicStroke(paint.stroke, BasicStroke.CAP_BUTT, BasicStroke.JOIN_ROUND));
             g.draw(s);
         } else {
             g.fill(s);

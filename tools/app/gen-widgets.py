@@ -58,10 +58,49 @@ def slim(path):
             if n.startswith("preset_thumb") or n.endswith("/"):
                 continue
             data = zin.read(n)
+            if n == "preset.json":
+                data = patch(os.path.basename(path)[:-5], data)
             if n.startswith("icons/") and n.endswith(".json"):
                 data = slim_icons(data)
             zout.writestr(fixed(n), data)
     return out.getvalue()
+
+
+def sine_path(width, height, period):
+    """An SVG path (KWGT's 0..100 box) for a sine wave `width` long, `height` from crest to trough."""
+    pts, steps = [], int(width / period * 24)
+    for i in range(steps + 1):
+        x = width * i / steps
+        y = 50 - 50 * math.sin(2 * math.pi * x / period)
+        pts.append(f"{100 * x / width:.2f},{y:.2f}")
+    return "M" + pts[0] + " L" + " L".join(pts[1:])
+
+
+def patch(name, data):
+    """App-only fixes for presets whose layout relies on KWGT quirks the engine can't reproduce.
+    The .kwgt files in widgets/ stay unchanged for KWGT users."""
+    if name != "Material3_Expanded_Media_Player":
+        return data
+    j = json.loads(data)
+
+    def walk(node):
+        for i, child in enumerate(node.get("viewgroup_items") or []):
+            if child.get("internal_title") == "Wave Progress":
+                # the wavy seek bar is 11 overlapping arcs; draw the same sine as one stroked path
+                child.pop("position_padding_bottom", None)
+                child["viewgroup_items"] = [{
+                    "internal_type": "ShapeModule", "internal_title": "Wave",
+                    "shape_type": "PATH", "shape_path": sine_path(256, 8.8, 51.2),
+                    "shape_width": 256.0, "shape_height": 8.8,
+                    "paint_style": "STROKE", "paint_stroke": 4.5,
+                    "position_anchor": "CENTERLEFT",
+                    "internal_toggles": {"paint_color": 100}, "internal_globals": {"paint_color": "fg-color"},
+                }]
+            else:
+                walk(child)
+
+    walk(j["preset_root"])
+    return json.dumps(j).encode()
 
 
 def fixed(name):

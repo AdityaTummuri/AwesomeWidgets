@@ -260,10 +260,11 @@ def time_left():
 def pulse_player():
     cs = f"{H}*0.7"
     pw = f"({W}-{cs}-{W}*0.16)"
-    tint = ("if(mi(state)=NONE, gv(bg), ce(ce(bp(dominant, mi(cover)), sat, 35), lum, "
-            "if(si(darkmode)=1, 14, 92)))")
-    playing_accent = ("if(mi(state)=NONE, #FFFF5A36, ce(ce(bp(vibrant, mi(cover)), sat, 85), lum, "
-                      "if(si(darkmode)=1, 62, 42)))")
+    # KWGT's ce() works in HSV: "lum" is brightness, so a soft card is low sat + high lum
+    tint = ("if(mi(state)=NONE, gv(bg), ce(ce(bp(dominant, mi(cover)), sat, if(si(darkmode)=1, 40, 12)), lum, "
+            "if(si(darkmode)=1, 16, 96)))")
+    playing_accent = ("if(mi(state)=NONE, #FFFF5A36, ce(ce(bp(vibrant, mi(cover)), sat, if(si(darkmode)=1, 65, 80)), lum, "
+                      "if(si(darkmode)=1, 90, 74)))")
     on_accent = "if(si(darkmode)=1, #FF101010, #FFFFFFFF)"
     children = [
         shape("RECT", sz(W, 1), sz(H, 1), color=F(tint, "#FF202020"), corners=F(f"{H}*0.12", 20.0), title="Card"),

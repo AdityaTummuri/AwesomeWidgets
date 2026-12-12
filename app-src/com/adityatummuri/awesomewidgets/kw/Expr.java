@@ -629,10 +629,11 @@ public final class Expr {
                 return lum > 0.5 ? "#FF000000" : "#FFFFFFFF";
             }
             case "lum": case "sat": {
-                float[] hsl = rgbToHsl(r, g, b);
-                if (mode.equals("lum")) hsl[2] = (float) Math.max(0, Math.min(1, amt / 100));
-                else hsl[1] = (float) Math.max(0, Math.min(1, amt / 100));
-                float[] o = hslToRgb(hsl[0], hsl[1], hsl[2]);
+                // Kustom edits colours in HSV: "lum" is the brightness (value), "sat" the HSV saturation
+                float[] hsv = rgbToHsv(r, g, b);
+                float t = (float) Math.max(0, Math.min(1, amt / 100));
+                if (mode.equals("lum")) hsv[2] = t; else hsv[1] = t;
+                float[] o = hsvToRgb(hsv[0], hsv[1], hsv[2]);
                 return colorStr(argb(a, o[0] * 255, o[1] * 255, o[2] * 255));
             }
         }
@@ -656,6 +657,18 @@ public final class Expr {
         else if (h < 300) { r = x; g = 0; b = c; }
         else { r = c; g = 0; b = x; }
         return new float[]{r + m, g + m, b + m};
+    }
+
+    static float[] rgbToHsv(int ri, int gi, int bi) {
+        float r = ri / 255f, g = gi / 255f, b = bi / 255f;
+        float max = Math.max(r, Math.max(g, b)), min = Math.min(r, Math.min(g, b)), d = max - min, h = 0;
+        if (d > 0) {
+            if (max == r) h = (g - b) / d + (g < b ? 6 : 0);
+            else if (max == g) h = (b - r) / d + 2;
+            else h = (r - g) / d + 4;
+            h *= 60;
+        }
+        return new float[]{h % 360, max == 0 ? 0 : d / max, max};
     }
 
     static float[] rgbToHsl(int ri, int gi, int bi) {

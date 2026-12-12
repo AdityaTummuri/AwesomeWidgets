@@ -357,14 +357,16 @@ class Env:
         amt = to_num(amount) if amount is not None else 0
         if mode == "alpha":
             return color_str(255 * amt / 100, r, g, b)
-        hh, ll, ss = colorsys.rgb_to_hls(r / 255, g / 255, b / 255)
+        # Kustom edits colours in HSV: "lum" is the brightness (value), "sat" the HSV saturation
+        hh, ss, vv = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
+        t = max(0.0, min(1.0, amt / 100))
         if mode == "lum":
-            ll = amt / 100
+            vv = t
         elif mode == "sat":
-            ss = amt / 100
+            ss = t
         else:
             raise KErr(f"ce({mode}) not supported by checker")
-        r, g, b = colorsys.hls_to_rgb(hh, ll, ss)
+        r, g, b = colorsys.hsv_to_rgb(hh, ss, vv)
         return color_str(a, r * 255, g * 255, b * 255)
 
 
