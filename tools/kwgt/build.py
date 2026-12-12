@@ -182,6 +182,8 @@ def main():
     failed = False
     for make in widgets.ALL:
         name, size, p = make()
+        # KWGT and the app read the design size from preset_info (editor pixels = 1.5 x KWGT units)
+        p["preset_info"]["width"], p["preset_info"]["height"] = round(size[0] * 1.5), round(size[1] * 1.5)
         problems = []
         for when in SAMPLE_TIMES:
             for dark in (False, True):

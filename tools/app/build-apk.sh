@@ -1,5 +1,6 @@
 #!/bin/sh
-# Builds the AAWidgets app from AAWidgets/ and signs it with keys/release.p12.
+# Builds the app from AAWidgets/ + app-src/ and signs it with keys/release.p12.
+# Needs: Java, Python 3 with Pillow, and the Android SDK build tools (see build-java.sh).
 # Output: dist/AwesomeWidgets-<version>.apk
 set -e
 cd "$(dirname "$0")/../.."
@@ -14,6 +15,9 @@ VERSION=$(sed -n 's/^  versionName: //p' AAWidgets/apktool.yml | tr -d "'\"" | c
 mkdir -p build dist
 OUT="dist/AwesomeWidgets-$VERSION.apk"
 
+# widgets/*.kwgt -> app widgets, then compile app-src/ (engine, updater, music access)
+python3 tools/app/gen-widgets.py
+tools/app/build-java.sh
 "$JAVA" -jar external/apktool.jar b AAWidgets -o build/unsigned.apk
 "$JAVA" -cp "$APKSIG" tools/app/SignApk.java sign keys/release.p12 awesomewidgets build/unsigned.apk "$OUT"
 rm -f build/unsigned.apk

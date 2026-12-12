@@ -1,44 +1,9 @@
 [
     {
-        "name": "Day Ring",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Day_Ring.kwgt",
-        "lightImage": "Day_Ring.kwgt.png",
-        "darkImage": "Day_RingDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Word Clock",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Word_Clock.kwgt",
-        "lightImage": "Word_Clock.kwgt.png",
-        "darkImage": "Word_ClockDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Binary Clock",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Binary_Clock.kwgt",
-        "lightImage": "Binary_Clock.kwgt.png",
-        "darkImage": "Binary_ClockDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Chroma Clock",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Chroma_Clock.kwgt",
-        "lightImage": "Chroma_Clock.kwgt.png",
-        "darkImage": "Chroma_ClockDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Resistor Clock",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Resistor_Clock.kwgt",
-        "lightImage": "Resistor_Clock.kwgt.png",
-        "darkImage": "Resistor_ClockDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "System Terminal",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/System_Terminal.kwgt",
-        "lightImage": "System_Terminal.kwgt.png",
-        "darkImage": "System_TerminalDark.kwgt.png",
+        "name": "Pulse Player",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Pulse_Player.kwgt",
+        "lightImage": "Pulse_Player.kwgt.png",
+        "darkImage": "Pulse_PlayerDark.kwgt.png",
         "size": "1x1"
     },
     {
@@ -49,17 +14,220 @@
         "size": "1x1"
     },
     {
-        "name": "Pulse Player",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Pulse_Player.kwgt",
-        "lightImage": "Pulse_Player.kwgt.png",
-        "darkImage": "Pulse_PlayerDark.kwgt.png",
+        "name": "System Terminal",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/System_Terminal.kwgt",
+        "lightImage": "System_Terminal.kwgt.png",
+        "darkImage": "System_TerminalDark.kwgt.png",
         "size": "1x1"
     },
     {
-        "name": "material notification widget",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/material_notification_widget.kwgt",
-        "lightImage": "material_notification_widget.kwgt.png",
-        "darkImage": "material_notification_widgetDark.kwgt.png",
+        "name": "Resistor Clock",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Resistor_Clock.kwgt",
+        "lightImage": "Resistor_Clock.kwgt.png",
+        "darkImage": "Resistor_ClockDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Chroma Clock",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Chroma_Clock.kwgt",
+        "lightImage": "Chroma_Clock.kwgt.png",
+        "darkImage": "Chroma_ClockDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Binary Clock",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Binary_Clock.kwgt",
+        "lightImage": "Binary_Clock.kwgt.png",
+        "darkImage": "Binary_ClockDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Word Clock",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Word_Clock.kwgt",
+        "lightImage": "Word_Clock.kwgt.png",
+        "darkImage": "Word_ClockDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Day Ring",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Day_Ring.kwgt",
+        "lightImage": "Day_Ring.kwgt.png",
+        "darkImage": "Day_RingDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Sun Info",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Sun_Info.kwgt",
+        "lightImage": "Dot_Sun_Info.kwgt.png",
+        "darkImage": "Dot_Sun_InfoDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Mini Calendar",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Mini_Calendar.kwgt",
+        "lightImage": "Dot_Mini_Calendar.kwgt.png",
+        "darkImage": "Dot_Mini_CalendarDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Media Player3",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Media_Player3.kwgt",
+        "lightImage": "Dot_Media_Player3.kwgt.png",
+        "darkImage": "Dot_Media_Player3Dark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Media Player2",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Media_Player2.kwgt",
+        "lightImage": "Dot_Media_Player2.kwgt.png",
+        "darkImage": "Dot_Media_Player2Dark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Media Player",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Media_Player.kwgt",
+        "lightImage": "Dot_Media_Player.kwgt.png",
+        "darkImage": "Dot_Media_PlayerDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Master Widget",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Master_Widget.kwgt",
+        "lightImage": "Dot_Master_Widget.kwgt.png",
+        "darkImage": "Dot_Master_WidgetDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Future Clock",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Future_Clock.kwgt",
+        "lightImage": "Dot_Future_Clock.kwgt.png",
+        "darkImage": "Dot_Future_ClockDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Digital Clock",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Digital_Clock.kwgt",
+        "lightImage": "Dot_Digital_Clock.kwgt.png",
+        "darkImage": "Dot_Digital_ClockDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Digital4",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Digital4.kwgt",
+        "lightImage": "Dot_Digital4.kwgt.png",
+        "darkImage": "Dot_Digital4Dark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Digital3",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Digital3.kwgt",
+        "lightImage": "Dot_Digital3.kwgt.png",
+        "darkImage": "Dot_Digital3Dark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Digital2",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Digital2.kwgt",
+        "lightImage": "Dot_Digital2.kwgt.png",
+        "darkImage": "Dot_Digital2Dark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Digital",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Digital.kwgt",
+        "lightImage": "Dot_Digital.kwgt.png",
+        "darkImage": "Dot_DigitalDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Date Time3",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Date_Time3.kwgt",
+        "lightImage": "Dot_Date_Time3.kwgt.png",
+        "darkImage": "Dot_Date_Time3Dark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Date Time2",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Date_Time2.kwgt",
+        "lightImage": "Dot_Date_Time2.kwgt.png",
+        "darkImage": "Dot_Date_Time2Dark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Date Time",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Date_Time.kwgt",
+        "lightImage": "Dot_Date_Time.kwgt.png",
+        "darkImage": "Dot_Date_TimeDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot CPU",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_CPU.kwgt",
+        "lightImage": "Dot_CPU.kwgt.png",
+        "darkImage": "Dot_CPUDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Battery Mini",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Battery_Mini.kwgt",
+        "lightImage": "Dot_Battery_Mini.kwgt.png",
+        "darkImage": "Dot_Battery_MiniDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Battery2",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Battery2.kwgt",
+        "lightImage": "Dot_Battery2.kwgt.png",
+        "darkImage": "Dot_Battery2Dark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Battery",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Battery.kwgt",
+        "lightImage": "Dot_Battery.kwgt.png",
+        "darkImage": "Dot_Battery.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Analog 5 Transparent",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Analog_5_Transparent.kwgt",
+        "lightImage": "Dot_Analog_5_Transparent.kwgt.png",
+        "darkImage": "Dot_Analog_5_TransparentDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Analog 5",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Analog_5.kwgt",
+        "lightImage": "Dot_Analog_5.kwgt.png",
+        "darkImage": "Dot_Analog_5Dark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Analog 3",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Analog_3.kwgt",
+        "lightImage": "Dot_Analog_3.kwgt.png",
+        "darkImage": "Dot_Analog_3Dark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Analog 2",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Analog_2.kwgt",
+        "lightImage": "Dot_Analog_2.kwgt.png",
+        "darkImage": "Dot_Analog_2Dark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Dot Analog",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Dot_Analog.kwgt",
+        "lightImage": "Dot_Analog.kwgt.png",
+        "darkImage": "Dot_AnalogDark.kwgt.png",
+        "size": "1x1"
+    },
+    {
+        "name": "Material Notification",
+        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Material_Notification.kwgt",
+        "lightImage": "Material_Notification.kwgt.png",
+        "darkImage": "Material_NotificationDark.kwgt.png",
         "size": "1x1"
     },
     {
@@ -74,174 +242,6 @@
         "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Universal_Media_Player.kwgt",
         "lightImage": "Universal_Media_Player.kwgt.png",
         "darkImage": "Universal_Media_Player.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Sun Info",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Sun_Info.kwgt",
-        "lightImage": "Nothing_Sun_Info.kwgt.png",
-        "darkImage": "Nothing_Sun_InfoDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Mini Calender",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Mini_Calender.kwgt",
-        "lightImage": "Nothing_Mini_Calender.kwgt.png",
-        "darkImage": "Nothing_Mini_CalenderDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Media Player3",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Media_Player3.kwgt",
-        "lightImage": "Nothing_Media_Player3.kwgt.png",
-        "darkImage": "Nothing_Media_Player3Dark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Media Player2",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Media_Player2.kwgt",
-        "lightImage": "Nothing_Media_Player2.kwgt.png",
-        "darkImage": "Nothing_Media_Player2Dark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Media Player",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Media_Player.kwgt",
-        "lightImage": "Nothing_Media_Player.kwgt.png",
-        "darkImage": "Nothing_Media_PlayerDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Master Widget",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Master_Widget.kwgt",
-        "lightImage": "Nothing_Master_Widget.kwgt.png",
-        "darkImage": "Nothing_Master_WidgetDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Future Clock",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Future_Clock.kwgt",
-        "lightImage": "Nothing_Future_Clock.kwgt.png",
-        "darkImage": "Nothing_Future_ClockDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Digital Clock",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Digital_Clock.kwgt",
-        "lightImage": "Nothing_Digital_Clock.kwgt.png",
-        "darkImage": "Nothing_Digital_ClockDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Digital4",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Digital4.kwgt",
-        "lightImage": "Nothing_Digital4.kwgt.png",
-        "darkImage": "Nothing_Digital4Dark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Digital3",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Digital3.kwgt",
-        "lightImage": "Nothing_Digital3.kwgt.png",
-        "darkImage": "Nothing_Digital3Dark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Digital2",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Digital2.kwgt",
-        "lightImage": "Nothing_Digital2.kwgt.png",
-        "darkImage": "Nothing_Digital2Dark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Digital",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Digital.kwgt",
-        "lightImage": "Nothing_Digital.kwgt.png",
-        "darkImage": "Nothing_DigitalDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Date Time3",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Date_Time3.kwgt",
-        "lightImage": "Nothing_Date_Time3.kwgt.png",
-        "darkImage": "Nothing_Date_Time3Dark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Date Time2",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Date_Time2.kwgt",
-        "lightImage": "Nothing_Date_Time2.kwgt.png",
-        "darkImage": "Nothing_Date_Time2Dark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Date Time",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Date_Time.kwgt",
-        "lightImage": "Nothing_Date_Time.kwgt.png",
-        "darkImage": "Nothing_Date_TimeDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing CPU",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_CPU.kwgt",
-        "lightImage": "Nothing_CPU.kwgt.png",
-        "darkImage": "Nothing_CPUDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Battery Mini",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Battery_Mini.kwgt",
-        "lightImage": "Nothing_Battery_Mini.kwgt.png",
-        "darkImage": "Nothing_Battery_MiniDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Battery2",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Battery2.kwgt",
-        "lightImage": "Nothing_Battery2.kwgt.png",
-        "darkImage": "Nothing_Battery2Dark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Battery",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Battery.kwgt",
-        "lightImage": "Nothing_Battery.kwgt.png",
-        "darkImage": "Nothing_Battery.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Analog 5 Transparent",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Analog_5_Transparent.kwgt",
-        "lightImage": "Nothing_Analog_5_Transparent.kwgt.png",
-        "darkImage": "Nothing_Analog_5_TransparentDark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Analog 5",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Analog_5.kwgt",
-        "lightImage": "Nothing_Analog_5.kwgt.png",
-        "darkImage": "Nothing_Analog_5Dark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Analog 3",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Analog_3.kwgt",
-        "lightImage": "Nothing_Analog_3.kwgt.png",
-        "darkImage": "Nothing_Analog_3Dark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Analog 2",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Analog_2.kwgt",
-        "lightImage": "Nothing_Analog_2.kwgt.png",
-        "darkImage": "Nothing_Analog_2Dark.kwgt.png",
-        "size": "1x1"
-    },
-    {
-        "name": "Nothing Analog ",
-        "link": "https://github.com/AdityaTummuri/AwesomeWidgets/tree/main/widgets/Nothing_Analog_.kwgt",
-        "lightImage": "Nothing_Analog_.kwgt.png",
-        "darkImage": "Nothing_Analog_Dark.kwgt.png",
         "size": "1x1"
     },
     {

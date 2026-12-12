@@ -14,3 +14,5 @@ __pycache__/
 # App build output
 build/
 dist/
+AAWidgets/build/
+AAWidgets/classes4.dex

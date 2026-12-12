@@ -7,7 +7,7 @@
 <p align="center">
   <b>Clever, lightweight home-screen widgets for any Android launcher.</b><br>
   Clocks you have never seen, a terminal for your phone, a player that matches your music,<br>
-  plus Nothing, OnePlus, Material You, iOS and Interstellar designs.
+  plus dot-matrix, Material You, iOS and Interstellar designs. All in one app, or in KWGT.
 </p>
 
 <p align="center">
@@ -93,7 +93,7 @@ There are two ways to use these widgets:
 <table>
   <tr>
     <th width="50%">🧩 KWGT widgets · 44 widgets</th>
-    <th width="50%">📱 AwesomeWidgets app · 19 widgets</th>
+    <th width="50%">📱 AwesomeWidgets app · 60 widgets</th>
   </tr>
   <tr>
     <td valign="top">
@@ -109,12 +109,13 @@ Fully customizable presets for [KWGT](https://play.google.com/store/apps/details
 </td>
     <td valign="top">
 
-A standalone app with Nothing and OnePlus widgets. No KWGT, no API key, built-in weather.
+**Every widget in one app**: all 44 from the gallery plus 16 app-only ones. No KWGT, no Pro key, no API key.
 
 1. Download the APK from [Releases](https://github.com/AdityaTummuri/AwesomeWidgets/releases).
 2. Install it and open **AwesomeWidgets**.
-3. Search for your city under **Weather area**.
+3. Search for your city under **Weather**, and turn on **Music access** for the players.
 4. Long-press your home screen → **Widgets** → **AwesomeWidgets**.
+5. Later updates: **Check for updates** in the app.
 
 </td>
   </tr>
@@ -172,143 +173,143 @@ All 44 KWGT widgets, by style. Tap a widget to download it.
 </details>
 
 <details>
-<summary><b>⚫ Nothing OS</b> · 24 widgets</summary>
+<summary><b>⚫ Dot Matrix</b> · 24 widgets</summary>
 <br>
 
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Analog_.kwgt"><img src="docs/previews/Nothing_Analog_.kwgt.png" height="150" alt="Nothing Analog"></a><br>
-      <b><a href="widgets/Nothing_Analog_.kwgt">Nothing Analog</a></b><br>
+      <a href="widgets/Dot_Analog.kwgt"><img src="docs/previews/Dot_Analog.kwgt.png" height="150" alt="Dot Analog"></a><br>
+      <b><a href="widgets/Dot_Analog.kwgt">Dot Analog</a></b><br>
       <sub>Dot-matrix analog clock</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Analog_2.kwgt"><img src="docs/previews/Nothing_Analog_2.kwgt.png" height="150" alt="Nothing Analog 2"></a><br>
-      <b><a href="widgets/Nothing_Analog_2.kwgt">Nothing Analog 2</a></b><br>
+      <a href="widgets/Dot_Analog_2.kwgt"><img src="docs/previews/Dot_Analog_2.kwgt.png" height="150" alt="Dot Analog 2"></a><br>
+      <b><a href="widgets/Dot_Analog_2.kwgt">Dot Analog 2</a></b><br>
       <sub>Analog clock with tick ring</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Analog_3.kwgt"><img src="docs/previews/Nothing_Analog_3.kwgt.png" height="150" alt="Nothing Analog 3"></a><br>
-      <b><a href="widgets/Nothing_Analog_3.kwgt">Nothing Analog 3</a></b><br>
+      <a href="widgets/Dot_Analog_3.kwgt"><img src="docs/previews/Dot_Analog_3.kwgt.png" height="150" alt="Dot Analog 3"></a><br>
+      <b><a href="widgets/Dot_Analog_3.kwgt">Dot Analog 3</a></b><br>
       <sub>Minimal outline hands</sub>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Analog_5.kwgt"><img src="docs/previews/Nothing_Analog_5.kwgt.png" height="150" alt="Nothing Analog 5"></a><br>
-      <b><a href="widgets/Nothing_Analog_5.kwgt">Nothing Analog 5</a></b><br>
+      <a href="widgets/Dot_Analog_5.kwgt"><img src="docs/previews/Dot_Analog_5.kwgt.png" height="150" alt="Dot Analog 5"></a><br>
+      <b><a href="widgets/Dot_Analog_5.kwgt">Dot Analog 5</a></b><br>
       <sub>Bold analog face</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Analog_5_Transparent.kwgt"><img src="docs/previews/Nothing_Analog_5_Transparent.kwgt.png" height="150" alt="Nothing Analog 5 Transparent"></a><br>
-      <b><a href="widgets/Nothing_Analog_5_Transparent.kwgt">Nothing Analog 5 Transparent</a></b><br>
+      <a href="widgets/Dot_Analog_5_Transparent.kwgt"><img src="docs/previews/Dot_Analog_5_Transparent.kwgt.png" height="150" alt="Dot Analog 5 Transparent"></a><br>
+      <b><a href="widgets/Dot_Analog_5_Transparent.kwgt">Dot Analog 5 Transparent</a></b><br>
       <sub>Analog face with no background</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Battery.kwgt"><img src="docs/previews/Nothing_Battery.kwgt.png" height="150" alt="Nothing Battery"></a><br>
-      <b><a href="widgets/Nothing_Battery.kwgt">Nothing Battery</a></b><br>
+      <a href="widgets/Dot_Battery.kwgt"><img src="docs/previews/Dot_Battery.kwgt.png" height="150" alt="Dot Battery"></a><br>
+      <b><a href="widgets/Dot_Battery.kwgt">Dot Battery</a></b><br>
       <sub>Battery level card</sub>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Battery2.kwgt"><img src="docs/previews/Nothing_Battery2.kwgt.png" height="150" alt="Nothing Battery2"></a><br>
-      <b><a href="widgets/Nothing_Battery2.kwgt">Nothing Battery2</a></b><br>
+      <a href="widgets/Dot_Battery2.kwgt"><img src="docs/previews/Dot_Battery2.kwgt.png" height="150" alt="Dot Battery2"></a><br>
+      <b><a href="widgets/Dot_Battery2.kwgt">Dot Battery2</a></b><br>
       <sub>Segmented battery meter</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Battery_Mini.kwgt"><img src="docs/previews/Nothing_Battery_Mini.kwgt.png" height="150" alt="Nothing Battery Mini"></a><br>
-      <b><a href="widgets/Nothing_Battery_Mini.kwgt">Nothing Battery Mini</a></b><br>
+      <a href="widgets/Dot_Battery_Mini.kwgt"><img src="docs/previews/Dot_Battery_Mini.kwgt.png" height="150" alt="Dot Battery Mini"></a><br>
+      <b><a href="widgets/Dot_Battery_Mini.kwgt">Dot Battery Mini</a></b><br>
       <sub>Compact battery ring</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_CPU.kwgt"><img src="docs/previews/Nothing_CPU.kwgt.png" height="150" alt="Nothing CPU"></a><br>
-      <b><a href="widgets/Nothing_CPU.kwgt">Nothing CPU</a></b><br>
+      <a href="widgets/Dot_CPU.kwgt"><img src="docs/previews/Dot_CPU.kwgt.png" height="150" alt="Dot CPU"></a><br>
+      <b><a href="widgets/Dot_CPU.kwgt">Dot CPU</a></b><br>
       <sub>CPU usage: system, user, idle</sub>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Date_Time.kwgt"><img src="docs/previews/Nothing_Date_Time.kwgt.png" height="150" alt="Nothing Date Time"></a><br>
-      <b><a href="widgets/Nothing_Date_Time.kwgt">Nothing Date Time</a></b><br>
+      <a href="widgets/Dot_Date_Time.kwgt"><img src="docs/previews/Dot_Date_Time.kwgt.png" height="150" alt="Dot Date Time"></a><br>
+      <b><a href="widgets/Dot_Date_Time.kwgt">Dot Date Time</a></b><br>
       <sub>Minimal date and time</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Date_Time2.kwgt"><img src="docs/previews/Nothing_Date_Time2.kwgt.png" height="150" alt="Nothing Date Time2"></a><br>
-      <b><a href="widgets/Nothing_Date_Time2.kwgt">Nothing Date Time2</a></b><br>
+      <a href="widgets/Dot_Date_Time2.kwgt"><img src="docs/previews/Dot_Date_Time2.kwgt.png" height="150" alt="Dot Date Time2"></a><br>
+      <b><a href="widgets/Dot_Date_Time2.kwgt">Dot Date Time2</a></b><br>
       <sub>Date and time, stacked</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Date_Time3.kwgt"><img src="docs/previews/Nothing_Date_Time3.kwgt.png" height="150" alt="Nothing Date Time3"></a><br>
-      <b><a href="widgets/Nothing_Date_Time3.kwgt">Nothing Date Time3</a></b><br>
+      <a href="widgets/Dot_Date_Time3.kwgt"><img src="docs/previews/Dot_Date_Time3.kwgt.png" height="150" alt="Dot Date Time3"></a><br>
+      <b><a href="widgets/Dot_Date_Time3.kwgt">Dot Date Time3</a></b><br>
       <sub>Date, time, temperature and AQI</sub>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Digital.kwgt"><img src="docs/previews/Nothing_Digital.kwgt.png" height="150" alt="Nothing Digital"></a><br>
-      <b><a href="widgets/Nothing_Digital.kwgt">Nothing Digital</a></b><br>
+      <a href="widgets/Dot_Digital.kwgt"><img src="docs/previews/Dot_Digital.kwgt.png" height="150" alt="Dot Digital"></a><br>
+      <b><a href="widgets/Dot_Digital.kwgt">Dot Digital</a></b><br>
       <sub>Dot-matrix digital clock</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Digital2.kwgt"><img src="docs/previews/Nothing_Digital2.kwgt.png" height="150" alt="Nothing Digital2"></a><br>
-      <b><a href="widgets/Nothing_Digital2.kwgt">Nothing Digital2</a></b><br>
+      <a href="widgets/Dot_Digital2.kwgt"><img src="docs/previews/Dot_Digital2.kwgt.png" height="150" alt="Dot Digital2"></a><br>
+      <b><a href="widgets/Dot_Digital2.kwgt">Dot Digital2</a></b><br>
       <sub>Digital clock, compact</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Digital3.kwgt"><img src="docs/previews/Nothing_Digital3.kwgt.png" height="150" alt="Nothing Digital3"></a><br>
-      <b><a href="widgets/Nothing_Digital3.kwgt">Nothing Digital3</a></b><br>
+      <a href="widgets/Dot_Digital3.kwgt"><img src="docs/previews/Dot_Digital3.kwgt.png" height="150" alt="Dot Digital3"></a><br>
+      <b><a href="widgets/Dot_Digital3.kwgt">Dot Digital3</a></b><br>
       <sub>Digital clock, large dots</sub>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Digital4.kwgt"><img src="docs/previews/Nothing_Digital4.kwgt.png" height="150" alt="Nothing Digital4"></a><br>
-      <b><a href="widgets/Nothing_Digital4.kwgt">Nothing Digital4</a></b><br>
+      <a href="widgets/Dot_Digital4.kwgt"><img src="docs/previews/Dot_Digital4.kwgt.png" height="150" alt="Dot Digital4"></a><br>
+      <b><a href="widgets/Dot_Digital4.kwgt">Dot Digital4</a></b><br>
       <sub>Digital clock, wide</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Digital_Clock.kwgt"><img src="docs/previews/Nothing_Digital_Clock.kwgt.png" height="150" alt="Nothing Digital Clock"></a><br>
-      <b><a href="widgets/Nothing_Digital_Clock.kwgt">Nothing Digital Clock</a></b><br>
+      <a href="widgets/Dot_Digital_Clock.kwgt"><img src="docs/previews/Dot_Digital_Clock.kwgt.png" height="150" alt="Dot Digital Clock"></a><br>
+      <b><a href="widgets/Dot_Digital_Clock.kwgt">Dot Digital Clock</a></b><br>
       <sub>Digital and analog in one</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Future_Clock.kwgt"><img src="docs/previews/Nothing_Future_Clock.kwgt.png" height="150" alt="Nothing Future Clock"></a><br>
-      <b><a href="widgets/Nothing_Future_Clock.kwgt">Nothing Future Clock</a></b><br>
+      <a href="widgets/Dot_Future_Clock.kwgt"><img src="docs/previews/Dot_Future_Clock.kwgt.png" height="150" alt="Dot Future Clock"></a><br>
+      <b><a href="widgets/Dot_Future_Clock.kwgt">Dot Future Clock</a></b><br>
       <sub>Futuristic segmented clock</sub>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Master_Widget.kwgt"><img src="docs/previews/Nothing_Master_Widget.kwgt.png" height="150" alt="Nothing Master Widget"></a><br>
-      <b><a href="widgets/Nothing_Master_Widget.kwgt">Nothing Master Widget</a></b><br>
+      <a href="widgets/Dot_Master_Widget.kwgt"><img src="docs/previews/Dot_Master_Widget.kwgt.png" height="150" alt="Dot Master Widget"></a><br>
+      <b><a href="widgets/Dot_Master_Widget.kwgt">Dot Master Widget</a></b><br>
       <sub>All-in-one dashboard</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Media_Player.kwgt"><img src="docs/previews/Nothing_Media_Player.kwgt.png" height="150" alt="Nothing Media Player"></a><br>
-      <b><a href="widgets/Nothing_Media_Player.kwgt">Nothing Media Player</a></b><br>
+      <a href="widgets/Dot_Media_Player.kwgt"><img src="docs/previews/Dot_Media_Player.kwgt.png" height="150" alt="Dot Media Player"></a><br>
+      <b><a href="widgets/Dot_Media_Player.kwgt">Dot Media Player</a></b><br>
       <sub>Dot-matrix media player</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Media_Player2.kwgt"><img src="docs/previews/Nothing_Media_Player2.kwgt.png" height="150" alt="Nothing Media Player2"></a><br>
-      <b><a href="widgets/Nothing_Media_Player2.kwgt">Nothing Media Player2</a></b><br>
+      <a href="widgets/Dot_Media_Player2.kwgt"><img src="docs/previews/Dot_Media_Player2.kwgt.png" height="150" alt="Dot Media Player2"></a><br>
+      <b><a href="widgets/Dot_Media_Player2.kwgt">Dot Media Player2</a></b><br>
       <sub>Mini media player</sub>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Media_Player3.kwgt"><img src="docs/previews/Nothing_Media_Player3.kwgt.png" height="150" alt="Nothing Media Player3"></a><br>
-      <b><a href="widgets/Nothing_Media_Player3.kwgt">Nothing Media Player3</a></b><br>
+      <a href="widgets/Dot_Media_Player3.kwgt"><img src="docs/previews/Dot_Media_Player3.kwgt.png" height="150" alt="Dot Media Player3"></a><br>
+      <b><a href="widgets/Dot_Media_Player3.kwgt">Dot Media Player3</a></b><br>
       <sub>Clean minimalist player</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Mini_Calender.kwgt"><img src="docs/previews/Nothing_Mini_Calender.kwgt.png" height="150" alt="Nothing Mini Calender"></a><br>
-      <b><a href="widgets/Nothing_Mini_Calender.kwgt">Nothing Mini Calender</a></b><br>
+      <a href="widgets/Dot_Mini_Calendar.kwgt"><img src="docs/previews/Dot_Mini_Calendar.kwgt.png" height="150" alt="Dot Mini Calendar"></a><br>
+      <b><a href="widgets/Dot_Mini_Calendar.kwgt">Dot Mini Calendar</a></b><br>
       <sub>Five-day calendar strip</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/Nothing_Sun_Info.kwgt"><img src="docs/previews/Nothing_Sun_Info.kwgt.png" height="150" alt="Nothing Sun Info"></a><br>
-      <b><a href="widgets/Nothing_Sun_Info.kwgt">Nothing Sun Info</a></b><br>
+      <a href="widgets/Dot_Sun_Info.kwgt"><img src="docs/previews/Dot_Sun_Info.kwgt.png" height="150" alt="Dot Sun Info"></a><br>
+      <b><a href="widgets/Dot_Sun_Info.kwgt">Dot Sun Info</a></b><br>
       <sub>Sunrise and sunset times</sub>
     </td>
   </tr>
@@ -345,8 +346,8 @@ All 44 KWGT widgets, by style. Tap a widget to download it.
       <sub>Minimal player, colours from the cover</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="widgets/material_notification_widget.kwgt"><img src="docs/previews/Material_Notification_Widget.kwgt.png" height="150" alt="Material Notification Widget"></a><br>
-      <b><a href="widgets/material_notification_widget.kwgt">Material Notification Widget</a></b><br>
+      <a href="widgets/Material_Notification.kwgt"><img src="docs/previews/Material_Notification.kwgt.png" height="150" alt="Material Notification Widget"></a><br>
+      <b><a href="widgets/Material_Notification.kwgt">Material Notification Widget</a></b><br>
       <sub>Shows and clears your latest notification</sub>
     </td>
   </tr>
@@ -399,47 +400,39 @@ All 44 KWGT widgets, by style. Tap a widget to download it.
 
 <img src="docs/assets/app-icon.png" width="72" align="left" alt="AwesomeWidgets app icon">
 
-A standalone Android app with 16 Nothing and 3 OnePlus widgets. No KWGT needed, no API key, built-in weather. Android 6.0+.<br clear="left">
+One Android app with **60 widgets**: every widget in the gallery above, plus 16 made only for the app. No KWGT needed, no API key, built-in weather. Android 6.0+.<br clear="left">
 
 <p align="center">
-  <img src="screenshots/home-light.jpg" width="32%" alt="Nothing widgets on the home screen (translucent)">
-  <img src="screenshots/home-dark.jpg" width="32%" alt="Nothing widgets on the home screen (dark)">
-  <img src="screenshots/nothing-weather.jpg" width="32%" alt="Nothing weather widgets">
+  <img src="screenshots/home-light.jpg" width="32%" alt="AwesomeWidgets on the home screen (translucent)">
+  <img src="screenshots/home-dark.jpg" width="32%" alt="AwesomeWidgets on the home screen (dark)">
+  <img src="screenshots/weather.jpg" width="32%" alt="Weather widgets">
 </p>
 
 <table>
   <tr>
-    <th width="50%">⚫ 16 Nothing widgets</th>
-    <th width="50%">🔴 3 OnePlus widgets</th>
+    <th width="50%">🧩 44 gallery widgets</th>
+    <th width="50%">📲 16 app-only widgets</th>
   </tr>
   <tr>
+    <td valign="top">
+
+- Every KWGT design above, drawn by the app's own engine
+- **Music players** work with Spotify, YouTube Music, Metrolist and any app that shows media controls
+- Follow your **light / dark mode**, wallpaper and Material You colours
+- Resize freely: designs adapt to the widget size
+
+</td>
     <td valign="top">
 
 - **Weather**: square, combo, forecast, air quality, sunrise / sunset
 - **Clocks**: analog, digital, world clock, away time, date
 - **Fun**: compass, photo (circle / rectangle), quotes and Snake
 - **Style**: Black, Translucent or Transparent
-- **Date font**: NType 82 or Lettera Mono
-
-</td>
-    <td valign="top">
-
-- *Clock*, *Weather* and *Weather &amp; Clock*
-- The real OnePlus **red "1"**, or an always-red hour digit
-- **Fonts**: OPlus Sans Black, OPlus Sans Light, O Sans Regular
-- **Styles**: Classic, Cyberpunk, Neon Cyan, Neon Purple, Neon Green
 - **Built-in weather** from [Open-Meteo](https://open-meteo.com), °C / °F
 
 </td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="screenshots/oneplus/clock-weather.jpg" width="24%" alt="OnePlus Weather &amp; Clock">
-  <img src="screenshots/oneplus/weather.jpg" width="24%" alt="OnePlus Weather">
-  <img src="screenshots/oneplus/clock.jpg" width="24%" alt="OnePlus Clock">
-  <img src="screenshots/oneplus/cyberpunk-neon.jpg" width="24%" alt="Cyberpunk neon style">
-</p>
 
 <details>
 <summary><b>All settings</b></summary>
@@ -447,21 +440,12 @@ A standalone Android app with 16 Nothing and 3 OnePlus widgets. No KWGT needed, 
 
 | Option | What it does |
 |---|---|
-| Nothing widgets: Style | Black, Translucent or Transparent. |
-| Nothing widgets: Date font | NType 82 or Lettera Mono. |
-| OnePlus widgets: Font | OPlus Sans Black, OPlus Sans Light or O Sans Regular. |
-| OnePlus widgets: Style | Classic (white), Cyberpunk, Neon Cyan, Neon Purple or Neon Green. |
-| Always red hour digit | Off: only a 1 is red (stock OnePlus). On: the last hour digit is always red. |
-| Show "Never Settle" | Shows the slogan when there is no weather line. |
-| "Never Settle" in red | Red slogan (default) or follow the style colour. |
-| Weather area / °F | City search and temperature unit. |
+| Widget style | Black, Translucent or Transparent. |
+| Date font | NType 82 or Lettera Mono. |
+| Weather / °F | City search and temperature unit. |
+| Check for updates | Downloads and installs the newest release from GitHub. The app also checks once a day when you open it. |
+| Music access | Lets the music widgets show and control what is playing. Nothing leaves your phone. |
 
-</details>
-
-<details>
-<summary><b>Every widget in the picker</b></summary>
-<br>
-<p align="center"><img src="screenshots/widget-picker.jpg" alt="All widgets in the Android widget picker" width="100%"></p>
 </details>
 
 ---
@@ -479,12 +463,14 @@ The checks read every clock at all 1,440 minutes of a day, test year start, year
 
 ### Build the app yourself
 
-The app is built from [`AAWidgets/`](AAWidgets) and signed with your own key (Java needed: `brew install openjdk`):
+The app is built from [`AAWidgets/`](AAWidgets) plus the widget engine in [`app-src/`](app-src), and signed with your own key. You need Java (`brew install openjdk`), Python 3 with Pillow, and the Android build tools (`brew install --cask android-commandlinetools`, then `sdkmanager "platforms;android-35" "build-tools;35.0.0"`):
 
 ```bash
 tools/app/make-release-key.sh   # once: creates keys/release.p12 (never committed, back it up!)
 tools/app/build-apk.sh          # builds + signs dist/AwesomeWidgets-<version>.apk
 ```
+
+Every `.kwgt` in [`widgets/`](widgets) becomes an app widget automatically (`tools/app/gen-widgets.py`). To check how the engine draws them on a computer, run `tools/app/test-engine.sh`: it renders each widget next to KWGT's own preview.
 
 **Verify a download:** official APKs are signed by `CN=AdityaTummuri, O=AwesomeWidgets` with this certificate SHA-256 fingerprint:
 
@@ -511,12 +497,11 @@ Check one with `apksigner verify --print-certs AwesomeWidgets-<version>.apk`, or
 
 ## 🙏 Credits
 
-- **OnePlus**: original widgets, OPlus Sans font and the Cyberpunk theme colours.
-- **Nothing**: widget design language and NType / Lettera Mono fonts.
+- **Nothing Technology**: NDot, NType and Lettera Mono fonts used by the dot-matrix widgets.
 - **[Open-Meteo](https://open-meteo.com)**: free open-source weather API.
 
 ## ⚖️ Disclaimer &amp; license
 
-This is an unofficial community project and is not affiliated with or endorsed by OnePlus, Nothing, Apple or Google. Brand names, widget designs and fonts belong to their owners.
+This is an unofficial community project and is not affiliated with or endorsed by Nothing, Apple or Google. Brand names, widget designs and fonts belong to their owners.
 
 Released under the [MIT License](LICENSE).

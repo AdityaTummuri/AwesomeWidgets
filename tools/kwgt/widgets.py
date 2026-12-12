@@ -32,7 +32,7 @@ def card(w, h, radius, color=G("bg")):
 def day_ring():
     children = [
         card(S, S, f"{S}*0.22"),
-        ticks(24, sz(S, 0.6), sz(S, 0.008), sz(S, 0.03), G("dim"), title="Hour ticks"),
+        ticks(24, sz(S, 0.6), 12.0, sz(S, 0.03), G("dim"), title="Hour ticks"),
         progress(F(MINUTES, 0.0), 1440.0, sz(S, 0.8), sz(S, 0.07),
                  G("accent"), G("dim"), title="Day progress"),
         stack("VERTICAL_CENTER", margin=F(f"{S}*0.012", 4.0), title="Center", children=[

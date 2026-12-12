@@ -854,6 +854,8 @@
 
     invoke-super {p0, p1}, Landroid/app/Activity;->onCreate(Landroid/os/Bundle;)V
 
+    invoke-static {p0}, Lcom/adityatummuri/awesomewidgets/aw/AwUpdate;->onOpen(Landroid/app/Activity;)V
+
     const-string p1, "aa_main"
 
     const/4 v0, 0x0
@@ -1059,11 +1061,11 @@
 
     invoke-virtual {v2, v4}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    const-string v2, "Nothing and OnePlus widgets for any launcher. Made by AdityaTummuri."
+    const-string v2, "Beautiful widgets for any launcher. Made by AdityaTummuri."
 
     invoke-virtual {p0, v2}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->note(Ljava/lang/String;)V
 
-    const-string v2, "NOTHING WIDGETS: STYLE"
+    const-string v2, "WIDGET STYLE"
 
     invoke-virtual {p0, v2}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->header(Ljava/lang/String;)V
 
@@ -1081,7 +1083,7 @@
 
     invoke-virtual {p0, v2}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->note(Ljava/lang/String;)V
 
-    const-string v2, "NOTHING WIDGETS: DATE FONT"
+    const-string v2, "DATE FONT"
 
     invoke-virtual {p0, v2}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->header(Ljava/lang/String;)V
 
@@ -1095,205 +1097,9 @@
 
     invoke-virtual {p0, v2, v0, v3}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->choices([Ljava/lang/String;II)V
 
-    const-string v0, "ONEPLUS WIDGETS: FONT"
-
-    invoke-virtual {p0, v0}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->header(Ljava/lang/String;)V
-
-    sget-object v0, Lnet/oneplus/widget/op/OpSettings;->NAMES:[Ljava/lang/String;
-
-    invoke-static {p0}, Lnet/oneplus/widget/op/OpSettings;->fontIndex(Landroid/content/Context;)I
-
-    move-result v2
-
-    const/4 v4, 0x2
-
-    invoke-virtual {p0, v0, v2, v4}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->choices([Ljava/lang/String;II)V
-
-    const-string v0, "ONEPLUS WIDGETS: STYLE"
-
-    invoke-virtual {p0, v0}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->header(Ljava/lang/String;)V
-
-    sget-object v0, Lnet/oneplus/widget/op/OpSettings;->STYLES:[Ljava/lang/String;
-
-    invoke-static {p0}, Lnet/oneplus/widget/op/OpSettings;->style(Landroid/content/Context;)I
-
-    move-result v2
-
     const/4 v5, 0x3
 
-    invoke-virtual {p0, v0, v2, v5}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->choices([Ljava/lang/String;II)V
-
-    new-instance v0, Landroid/widget/LinearLayout;
-
-    invoke-direct {v0, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
-
-    iput-object v0, p0, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->swatches:Landroid/widget/LinearLayout;
-
-    iget-object v0, p0, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->swatches:Landroid/widget/LinearLayout;
-
-    invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->setOrientation(I)V
-
-    iget-object v0, p0, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->swatches:Landroid/widget/LinearLayout;
-
-    const/16 v2, 0x8
-
-    invoke-virtual {p0, v2}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->dp(I)I
-
-    move-result v6
-
-    invoke-virtual {p0, v2}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->dp(I)I
-
-    move-result v7
-
-    invoke-virtual {p0, v2}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->dp(I)I
-
-    move-result v8
-
-    invoke-virtual {v0, v6, v7, v1, v8}, Landroid/widget/LinearLayout;->setPadding(IIII)V
-
-    move v0, v3
-
-    :goto_0
-    sget-object v6, Lnet/oneplus/widget/op/OpSettings;->MAIN:[I
-
-    array-length v6, v6
-
-    if-ge v0, v6, :cond_0
-
-    new-instance v6, Landroid/view/View;
-
-    invoke-direct {v6, p0}, Landroid/view/View;-><init>(Landroid/content/Context;)V
-
-    new-instance v7, Landroid/widget/LinearLayout$LayoutParams;
-
-    const/16 v8, 0x22
-
-    invoke-virtual {p0, v8}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->dp(I)I
-
-    move-result v9
-
-    invoke-virtual {p0, v8}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->dp(I)I
-
-    move-result v8
-
-    invoke-direct {v7, v9, v8}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
-
-    const/16 v8, 0xc
-
-    invoke-virtual {p0, v8}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->dp(I)I
-
-    move-result v8
-
-    iput v8, v7, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
-
-    invoke-virtual {v6, v7}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    new-instance v7, Landroid/graphics/drawable/GradientDrawable;
-
-    invoke-direct {v7}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
-
-    invoke-virtual {v7, v3}, Landroid/graphics/drawable/GradientDrawable;->setShape(I)V
-
-    sget-object v8, Lnet/oneplus/widget/op/OpSettings;->MAIN:[I
-
-    aget v8, v8, v0
-
-    invoke-virtual {v7, v8}, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
-
-    invoke-virtual {p0, v4}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->dp(I)I
-
-    move-result v8
-
-    const v9, 0x66ffffff
-
-    invoke-virtual {v7, v8, v9}, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
-
-    invoke-virtual {v6, v7}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
-
-    sget-object v7, Lnet/oneplus/widget/op/OpSettings;->MAIN:[I
-
-    aget v7, v7, v0
-
-    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v7
-
-    invoke-virtual {v6, v7}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
-
-    invoke-virtual {v6, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    iget-object v7, p0, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->swatches:Landroid/widget/LinearLayout;
-
-    invoke-virtual {v7, v6}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
-
-    add-int/lit8 v0, v0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    iget-object v0, p0, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->root:Landroid/widget/LinearLayout;
-
-    iget-object v4, p0, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->swatches:Landroid/widget/LinearLayout;
-
-    invoke-virtual {v0, v4}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
-
-    iget-object v0, p0, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->swatches:Landroid/widget/LinearLayout;
-
-    invoke-static {p0}, Lnet/oneplus/widget/op/OpSettings;->style(Landroid/content/Context;)I
-
-    move-result v4
-
-    if-lez v4, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    move v1, v2
-
-    :goto_1
-    invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->setVisibility(I)V
-
-    const-string v0, "ONEPLUS WIDGETS: DETAILS"
-
-    invoke-virtual {p0, v0}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->header(Ljava/lang/String;)V
-
-    const-string v0, "Always red hour digit"
-
-    const-string v1, "Off: only a 1 is red, like stock OnePlus"
-
-    const-string v2, "red"
-
-    invoke-static {p0}, Lnet/oneplus/widget/op/OpSettings;->redHour(Landroid/content/Context;)Z
-
-    move-result v4
-
-    invoke-virtual {p0, v0, v1, v2, v4}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->toggle(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
-
-    const-string v0, "Show \u201cNever Settle\u201d"
-
-    const-string v1, "Shown when there is no weather line"
-
-    const-string v2, "slogan"
-
-    invoke-static {p0}, Lnet/oneplus/widget/op/OpSettings;->showSlogan(Landroid/content/Context;)Z
-
-    move-result v4
-
-    invoke-virtual {p0, v0, v1, v2, v4}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->toggle(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
-
-    const-string v0, "\u201cNever Settle\u201d in red"
-
-    const-string v1, "Off follows the style colour"
-
-    const-string v2, "slogan_red"
-
-    invoke-static {p0}, Lnet/oneplus/widget/op/OpSettings;->sloganRed(Landroid/content/Context;)Z
-
-    move-result v4
-
-    invoke-virtual {p0, v0, v1, v2, v4}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->toggle(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
-
-    const-string v0, "WEATHER (ONEPLUS AND NOTHING WIDGETS)"
+    const-string v0, "WEATHER"
 
     invoke-virtual {p0, v0}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->header(Ljava/lang/String;)V
 
@@ -1450,15 +1256,19 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
+    iget-object v0, p0, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->root:Landroid/widget/LinearLayout;
+
+    invoke-static {p0, v0}, Lcom/adityatummuri/awesomewidgets/aw/AwUpdate;->addSection(Landroid/app/Activity;Landroid/widget/LinearLayout;)V
+
     const-string v0, "ABOUT"
 
     invoke-virtual {p0, v0}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->header(Ljava/lang/String;)V
 
-    const-string v0, "Nothing widgets: designs, icons, fonts (NDot, NType, Lettera Mono), quotes and games by Nothing Technology Limited. Unofficial port, not affiliated with Nothing."
+    const-string v0, "Credits: dot-matrix designs, icons, fonts (NDot, NType, Lettera Mono), quotes and games are by Nothing Technology Limited. Unofficial, not affiliated with Nothing."
 
     invoke-virtual {p0, v0}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->note(Ljava/lang/String;)V
 
-    const-string v0, "OnePlus widgets: designs and OPlus Sans by OnePlus, unofficial and not affiliated with OnePlus. Weather data by Open-Meteo.com. AwesomeWidgets is made by AdityaTummuri."
+    const-string v0, "AwesomeWidgets is made by AdityaTummuri. Weather data by Open-Meteo.com."
 
     invoke-virtual {p0, v0}, Lcom/adityatummuri/awesomewidgets/nothing/AAWidgetsActivity;->note(Ljava/lang/String;)V
 
@@ -1914,9 +1724,9 @@
 
     move-result-object v3
 
-    const-string v4, "Nothing and OnePlus widgets that work in any launcher. No Nothing phone needed."
+    const-string v4, "Beautiful home-screen widgets that work in any launcher, on any Android phone."
 
-    const-string v5, "Long-press your home screen, tap Widgets and look for AwesomeWidgets. Nothing widgets follow the style you pick here. For weather, choose your city in this app."
+    const-string v5, "Long-press your home screen, tap Widgets and look for AwesomeWidgets. Widgets follow the style you pick here. For weather, choose your city in this app."
 
     const-string v6, "AwesomeWidgets is free and open source. A star on GitHub is the easiest way to say thanks and helps others find it."
 

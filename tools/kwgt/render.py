@@ -223,7 +223,9 @@ class Renderer:
             if n.get("progress_mode") == "SHAPES":
                 cnt = int(self.num(n, "progress_count", 12))
                 col = self.color(n, "color_fgcolor")
-                sw = self.num(n, "style_width", 2.0) * k
+                # style_width is a percentage of each shape's slot along the circle
+                slot = math.pi * self.num(n, "style_size", 100.0) / max(1, cnt)
+                sw = slot * self.num(n, "style_width", 50.0) / 100 * k
                 cx, cy = (bx[0] + bx[2]) / 2, (bx[1] + bx[3]) / 2
                 for i in range(cnt):
                     ang = 2 * math.pi * i / cnt
