@@ -60,8 +60,15 @@ def slim(path):
             data = zin.read(n)
             if n.startswith("icons/") and n.endswith(".json"):
                 data = slim_icons(data)
-            zout.writestr(n, data)
+            zout.writestr(fixed(n), data)
     return out.getvalue()
+
+
+def fixed(name):
+    """Zip entry with a fixed date, so rebuilding gives byte-identical files."""
+    zi = zipfile.ZipInfo(name, date_time=(2020, 1, 1, 0, 0, 0))
+    zi.compress_type = zipfile.ZIP_DEFLATED
+    return zi
 
 
 def slim_icons(data):
@@ -146,8 +153,8 @@ def main():
     # shared assets: Material icon font (presets without an icon set) and Roboto (KWGT's default font)
     with zipfile.ZipFile(os.path.join(REPO, "widgets", "Mini_Media_Player.kwgt")) as z, \
             zipfile.ZipFile(os.path.join(kw_assets, "_icons.zip"), "w", zipfile.ZIP_DEFLATED) as out:
-        out.writestr("icons/material.ttf", z.read("icons/material.ttf"))
-        out.writestr("icons/material.json", slim_icons(z.read("icons/material.json")))
+        out.writestr(fixed("icons/material.ttf"), z.read("icons/material.ttf"))
+        out.writestr(fixed("icons/material.json"), slim_icons(z.read("icons/material.json")))
     with zipfile.ZipFile(os.path.join(REPO, "widgets", "Universal_Media_Player.kwgt")) as z:
         with open(os.path.join(kw_assets, "_roboto.ttf"), "wb") as f:
             f.write(z.read("fonts/Roboto.ttf"))
