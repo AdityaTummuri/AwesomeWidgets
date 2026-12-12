@@ -483,6 +483,14 @@ tools/app/make-release-key.sh   # once: creates keys/release.p12 (never committe
 tools/app/build-apk.sh          # builds + signs dist/AwesomeWidgets-<version>.apk
 ```
 
+**Verify a download:** official APKs are signed by `CN=AdityaTummuri, O=AwesomeWidgets` with this certificate SHA-256 fingerprint:
+
+```
+DE:7F:3A:E9:E8:AF:0F:D1:24:67:24:43:62:3E:3B:6D:35:3D:70:8C:9F:12:69:80:6B:32:68:FF:60:06:FE:FB
+```
+
+Check one with `apksigner verify --print-certs AwesomeWidgets-<version>.apk`, or with `tools/app/SignApk.java verify`. If the fingerprint differs, don't install it.
+
 ---
 
 ## 💬 Community
