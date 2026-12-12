@@ -474,6 +474,15 @@ python3 tools/kwgt/build.py           # rebuild widgets/*.kwgt and docs/previews
 
 The checks read every clock at all 1,440 minutes of a day, test year start, year end and leap days, and fail if anything is drawn outside the widget. Add a design to [`tools/kwgt/widgets.py`](tools/kwgt/widgets.py) and the build does the rest.
 
+### Build the app yourself
+
+The app is built from [`AAWidgets/`](AAWidgets) and signed with your own key (Java needed: `brew install openjdk`):
+
+```bash
+tools/app/make-release-key.sh   # once: creates keys/release.p12 (never committed, back it up!)
+tools/app/build-apk.sh          # builds + signs dist/AwesomeWidgets-<version>.apk
+```
+
 ---
 
 ## 💬 Community

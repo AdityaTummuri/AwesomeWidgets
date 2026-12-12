@@ -166,7 +166,7 @@
 
     const/4 v4, 0x2
 
-    const-string v5, "com.awesomeandro.widgetsplus"
+    const-string v5, "com.adityatummuri.awesomewidgets"
 
     const/4 v6, 0x0
 

@@ -216,7 +216,7 @@
 
     sget v1, Lm/f;->b:I
 
-    const-string v3, "com.awesomeandro.widgetsplus"
+    const-string v3, "com.adityatummuri.awesomewidgets"
 
     const/4 v4, 0x0
 
