@@ -24,7 +24,7 @@
   <a href="#-awesomewidgets-originals"><b>Originals</b></a> ·
   <a href="#-get-started"><b>Get started</b></a> ·
   <a href="#-kwgt-gallery"><b>Gallery</b></a> ·
-  <a href="#-aawidgets-app"><b>AAWidgets app</b></a> ·
+  <a href="#-awesomewidgets-app"><b>App</b></a> ·
   <a href="#-make-your-own"><b>Make your own</b></a>
 </p>
 
@@ -93,7 +93,7 @@ There are two ways to use these widgets:
 <table>
   <tr>
     <th width="50%">🧩 KWGT widgets · 44 widgets</th>
-    <th width="50%">📱 AAWidgets app · 19 widgets</th>
+    <th width="50%">📱 AwesomeWidgets app · 19 widgets</th>
   </tr>
   <tr>
     <td valign="top">
@@ -112,9 +112,9 @@ Fully customizable presets for [KWGT](https://play.google.com/store/apps/details
 A standalone app with Nothing and OnePlus widgets. No KWGT, no API key, built-in weather.
 
 1. Download the APK from [Releases](https://github.com/AdityaTummuri/AwesomeWidgets/releases).
-2. Install it and open **AAWidgets**.
+2. Install it and open **AwesomeWidgets**.
 3. Search for your city under **Weather area**.
-4. Long-press your home screen → **Widgets** → **AAWidgets**.
+4. Long-press your home screen → **Widgets** → **AwesomeWidgets**.
 
 </td>
   </tr>
@@ -395,13 +395,16 @@ All 44 KWGT widgets, by style. Tap a widget to download it.
 
 ---
 
-## 📱 AAWidgets app
+## 📱 AwesomeWidgets app
+
+<img src="docs/assets/app-icon.png" width="72" align="left" alt="AwesomeWidgets app icon">
+
+A standalone Android app with 16 Nothing and 3 OnePlus widgets. No KWGT needed, no API key, built-in weather. Android 6.0+.<br clear="left">
 
 <p align="center">
-  <img src="screenshots/home-light.jpg" width="24%" alt="Nothing widgets on the home screen (translucent)">
-  <img src="screenshots/home-dark.jpg" width="24%" alt="Nothing widgets on the home screen (dark)">
-  <img src="screenshots/nothing-weather.jpg" width="24%" alt="Nothing weather widgets">
-  <img src="screenshots/settings.jpg" width="24%" alt="AAWidgets settings">
+  <img src="screenshots/home-light.jpg" width="32%" alt="Nothing widgets on the home screen (translucent)">
+  <img src="screenshots/home-dark.jpg" width="32%" alt="Nothing widgets on the home screen (dark)">
+  <img src="screenshots/nothing-weather.jpg" width="32%" alt="Nothing weather widgets">
 </p>
 
 <table>

@@ -10,7 +10,7 @@ APKSIG=external/apksig-9.5.3.jar
 
 [ -e keys/release.p12 ] || { echo "No keys/release.p12: run tools/app/make-release-key.sh first." >&2; exit 1; }
 
-VERSION=$(sed -n 's/^  versionName: \([^ ]*\).*/\1/p' AAWidgets/apktool.yml)
+VERSION=$(sed -n 's/^  versionName: //p' AAWidgets/apktool.yml | tr -d "'\"" | cut -d' ' -f1)
 mkdir -p build dist
 OUT="dist/AwesomeWidgets-$VERSION.apk"
 

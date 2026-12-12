@@ -5,7 +5,7 @@
     <string name="about_privacy_policy">Privacy Policy</string>
     <string name="about_release_note_title">Update log:</string>
     <string name="about_terms_service">Terms of Service</string>
-    <string name="app_name">AAWidgets</string>
+    <string name="app_name">AwesomeWidgets</string>
     <string name="app_not_found">Weather App Not Found</string>
     <string name="back_button_label">Back</string>
     <string name="capital_off">OFF</string>
@@ -52,7 +52,7 @@
     <string name="op_label_clock">OnePlus Clock</string>
     <string name="op_label_weather">OnePlus Weather</string>
     <string name="op_label_weather_clock">OnePlus Weather &amp; Clock</string>
-    <string name="op_settings_label">AAWidgets</string>
+    <string name="op_settings_label">AwesomeWidgets</string>
     <string name="nt_credit">Nothing widgets: design, fonts and assets by Nothing Technology Limited. Unofficial port.</string>
     <string name="nt_label_analog_bold">Nothing Analog Clock (Bold)</string>
     <string name="nt_label_analog_scale">Nothing Analog Clock (Scale)</string>
